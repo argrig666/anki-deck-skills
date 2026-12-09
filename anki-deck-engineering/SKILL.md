@@ -31,6 +31,12 @@ validating an Anki deck.
 - Italian examples use stress-marking diacritics on polysyllabic words.
 - English glosses use semicolons to separate senses.
 
+## English dictionary deck (`Wordwise`) — confirmed styling
+
+- **Deck / Note type:** `English Dict` / `Wordwise` (exported from `wordwise.me` browser extension).
+- **Theme:** Warm Espresso (`#1C1816` card on `#13100E`, `#26201D` tinted header band, Modern Sans headword, bold `#E9B884` copper `<mark>` in context, `.lookup-footer` hidden).
+- **One-click restyler & canonical stylesheet:** `https://github.com/argrig666/wordwise-espresso-style` (Anki add-on `wordwise_espresso_style` + AnkiConnect CLI; preserves `/* WORDWISE_VERSION:1.3.0.4 */` to avoid export overwrites).
+
 ## Construction and validation
 
 1. Inspect the input material and identify the intended note type, fields, templates, deck,
