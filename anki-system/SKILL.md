@@ -21,7 +21,11 @@ system has three independently recoverable layers:
   `italian-didactic-examples`.
 - French or Russian cards: read the corresponding language skill plus
   `language-card-authoring` and `translation-formatting`.
-- Live Anki inspection or additions: read `anki-direct`. Preserve its confirmation boundaries.
+- All Anki collection reads, audits, additions, field/template updates, or exports: prefer
+  **AnkiConnect** via `anki-direct` (`http://127.0.0.1:8765`). Preserve its confirmation
+  boundaries.
+- Direct SQLite collection edits (fallback only when AnkiConnect cannot perform the operation
+  and Anki is closed): read `anki-note-sync`.
 - Deck structure, imports, exports, or model changes: read `anki-deck-engineering`.
 - Collection recovery or synchronization: read `references/recovery.md` before acting.
 - Durable new preference: update the narrowest relevant skill, validate, commit, and push.

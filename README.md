@@ -20,7 +20,7 @@ See `anki-system/references/recovery.md` for failure scenarios and backup bounda
 - `anki-core/SKILL.md` — universal note/card engineering and validation
 - `anki-deck-engineering/SKILL.md` — deck structure, note models, imports, exports, and validation
 - `anki-deck-review/SKILL.md` — systematic deck-content review
-- `anki-note-sync/SKILL.md` — safe collection synchronization rules
+- `anki-note-sync/SKILL.md` — safe SQLite collection synchronization rules (fallback)
 - `language-card-authoring/SKILL.md` — language-agnostic card-generation workflow
 - `italian-anki/SKILL.md` — Italian morphology, usage, and card conventions
 - `italian-language-qa/SKILL.md` — Italian linguistic quality assurance
@@ -29,7 +29,7 @@ See `anki-system/references/recovery.md` for failure scenarios and backup bounda
 - `russian-anki/SKILL.md` — Russian morphology, stress, and card conventions
 - `tts-audio/SKILL.md` — text-to-speech generation, naming, and QA
 - `tts-neural-principles/SKILL.md` — neural TTS language and voice principles
-- `anki-direct/SKILL.md` — safe direct interaction with a running Anki instance
+- `anki-direct/SKILL.md` — preferred AnkiConnect interaction workflow
 - `translation-formatting/SKILL.md` — multiline translation layout and bilingual paragraph formatting
 - `git-verify-and-sync/SKILL.md` — verified Git and GitHub publishing workflow
 - `anki-system/SKILL.md` — entry point, recovery model, task routing, and continuity rules

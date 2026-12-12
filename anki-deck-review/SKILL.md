@@ -5,7 +5,7 @@ description: Audit and correct Italian examples in a user’s real Anki collecti
 
 # Anki deck review
 
-Use this skill for Italian Anki-deck audits, example correction, and follow-up verification. For any write, also apply the `anki-note-sync` skill’s sync-metadata requirements.
+Use this skill for Italian Anki-deck audits, example correction, and follow-up verification. Prefer **AnkiConnect** (`anki-direct`) for reading and updating notes in the live collection; only apply `anki-note-sync` if falling back to direct SQLite edits while Anki is closed.
 
 ## Locate the real collection
 
@@ -30,4 +30,4 @@ For each issue, record the card/headword, current example, corrected example, an
 
 ## Editing boundary
 
-Do not modify unrelated decks, scheduling data, tags, media, or note fields. Before writing, make a recoverable backup and confirm the exact target collection. After writing, reopen/read the saved collection and verify representative corrections plus pending sync metadata. Do not resolve AnkiWeb conflicts silently; leave the local/server choice to the user.
+Do not modify unrelated decks, scheduling data, tags, media, or note fields. Before writing, make a recoverable backup (`exportPackage` with `includeSched: true` via AnkiConnect, or a collection file copy if using the SQLite fallback) and confirm the exact target collection. After writing, verify representative corrections via `notesInfo` (or check saved fields plus `usn = -1` if using the SQLite fallback). Do not resolve AnkiWeb conflicts silently; leave the local/server choice to the user.

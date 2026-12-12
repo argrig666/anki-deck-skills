@@ -5,7 +5,9 @@ description: Safely edit notes in a local Anki collection and ensure every chang
 
 # Anki note sync
 
-Use this skill whenever editing a local Anki collection directly or through an Anki-compatible import/edit workflow.
+> **Fallback only:** **AnkiConnect** (`anki-direct`) is the preferred mode of interaction with Anki because Anki automatically manages `csum`, `mod`, and `usn` sync metadata. Use this skill only when direct SQLite collection editing is required (with Anki closed) because AnkiConnect is unavailable or cannot perform the operation.
+
+Use this skill whenever editing a local Anki collection database directly outside AnkiConnect.
 
 ## Required invariants
 
